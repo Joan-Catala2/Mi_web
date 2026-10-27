@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Joan Català Mateu — Diario personal</title>
+  <meta name="description" content="Diario personal de Joan Català Mateu: esgrima, viajar, aprender inglés y crear proyectos con inteligencia artificial. Bachillerato, 1º DAM (IES Simarro) y C1 de valenciano.">
+  <meta name="author" content="Joan Català Mateu">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+   
+  <!-- ============================ CABECERA ============================ -->
+    <header class="masthead">
+    <a class="masthead__brand" href="#inicio">
+      <span class="masthead__name">Joan Català Mateu</span>
+      <span class="masthead__phrase">Diario personal — esgrima, DAM e inteligencia artificial</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav">Índice</button>
+    <nav class="nav" id="nav" aria-label="Índice del diario">
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#esgrima">Esgrima</a>
+      <a href="#viajar">Viajar</a>
+      <a href="#musica">Música</a>
+      <a href="#ingles">Inglés</a>
+      <a href="#estudios">Estudios</a>
+      <a href="#ia">IA y programación</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#contacto" class="nav__contact">Contacto</a>
+    </nav>
+  </header>
+
+  <main class="entry" id="inicio">
+
+       <!-- ================================================================
+         HERO — apertura limpia: nombre (negro/dorado/negro) + frase + CTA.
+         Sin imagen y sin el rótulo "Sobre mí y mi método" (ese título
+         solo aparece más abajo, en su entrada).
+         ================================================================ -->
+        <section class="hero" aria-labelledby="hero-name">
+      <div class="hero__text">
+        <p class="hero__eyebrow">Bachillerato · 1º DAM · C1 de valencià</p>
+
+        <!-- Nombre: Joan negro · Català dorado · Mateu negro.
+             class="glitch" + data-text activan el efecto "virus" (ver CSS 20). -->
+        <h1 class="hero__name glitch" id="hero-name" data-text="Joan Català Mateu">
+          <span>Joan</span> <span class="gold">Català</span> <span>Mateu</span>
+        </h1>
+
+        <p class="hero__phrase">
+          Esgrimista de alto rendimiento, estudiante de Desarrollo de Aplicaciones
+          Multiplataforma y futuro viviendo de crear proyectos con inteligencia artificial.
+        </p>
+
+        <a class="btn btn--gold hero__cta" href="#contacto">Contáctame</a>
+      </div>
+
+      <!-- Imagen de esgrima al lado del nombre. Cambia el src por tu foto real. -->
+      <figure class="hero__media" data-reveal>
+        <img src="https://picsum.photos/seed/fencing-salle-darmes/600/750"
+             alt="Sala de esgrima con arma y máscara" width="600" height="750" loading="eager">
+        <figcaption>Esgrima · sala de armas.</figcaption>
+      </figure>
+    </section>
+    
+    <!-- ============ INTRO (ficha + sumario) ============ -->
+    <section class="intro" aria-label="Introducción">
+      <p class="lead" data-reveal>
+        Me llamo Joan Català Mateu. Tengo el Bachillerato, estudio primero de
+        <strong>Desarrollo de Aplicaciones Multiplataforma</strong> en el IES Simarro, poseo el
+        <strong>C1 de valenciano</strong> y llevo siete años entrenando esgrima. Esta página es
+        mi diario: escribo aquí, con calma, sobre lo que hago y lo que voy aprendiendo.
+      </p>
+
+      <dl class="ficha" data-reveal>
+        <div><dt>Nombre</dt><dd>Joan Català Mateu</dd></div>
+        <div><dt>Estudios</dt><dd>Bachillerato · 1º DAM (IES Simarro)</dd></div>
+        <div><dt>Idiomas</dt><dd>Valencià (C1), castellano e inglés en aprendizaje</dd></div>
+        <div><dt>Deporte</dt><dd>Esgrima, siete años</dd></div>
+        <div><dt>Interés</dt><dd>Crear proyectos propios con IA</dd></div>
+      </dl>
+
+      <nav class="toc" aria-label="Sumario" data-reveal>
+        <p class="toc__label">En este diario</p>
+        <ol>
+          <li><a href="#sobre-mi">Sobre mí y mi método</a></li>
+          <li><a href="#esgrima">Siete años de esgrima</a></li>
+          <li><a href="#viajar">Viajar para entender</a></li>
+          <li><a href="#musica">La música como método</a></li>
+          <li><a href="#ingles">Aprender inglés</a></li>
+          <li><a href="#estudios">Estudios y formación</a></li>
+          <li><a href="#ia">Quiero vivir de crear con IA</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+        </ol>
+      </nav>
+    </section>
+
+    <!-- ============ ENTRADA 01 · SOBRE MÍ (sin imagen) ============ -->
+    <article class="post" id="sobre-mi" aria-labelledby="sobre-title">
+      <header class="post__head">
+        <h2 id="sobre-title">Sobre mí y mi método</h2>
+        <p class="post__meta"><time datetime="2025">2025</time> · Presentación</p>
+      </header>
+      <p>
+        Mi día se ordena alrededor de dos actividades: entrenar y estudiar. La esgrima me impuso
+        pronto una disciplina de horarios, y la programación me ha enseñado a aplicar esa misma
+        disciplina a un problema distinto. No concibo el trabajo de otra manera: se prepara, se
+        ejecuta, se revisa con calma y se corrige. Lo que no se revisa, no mejora.
+      </p>
+      <p>
+        Me interesa hacer bien las cosas antes que hacerlas rápidas. Prefiero terminar un
+        proyecto pequeño y bien acabado que empezar cinco a la vez. Ese criterio, que en la sala
+        de armas se mide en un solo toque, en el código se traduce en detalles: nombrar bien las
+        cosas, ordenar el trabajo, probar lo que he hecho.
+      </p>
+    </article>
+
+    <!-- ============ ENTRADA 02 · ESGRIMA ============ -->
+    <article class="post" id="esgrima" aria-labelledby="esgrima-title">
+      <header class="post__head">
+        <h2 id="esgrima-title">Siete años de esgrima</h2>
+        <p class="post__meta"><time datetime="2018">2018</time> – <time datetime="2025">2025</time> · Deporte</p>
+      </header>
+      <p>
+        La esgrima es un deporte de lectura: antes de atacar hay que entender qué está haciendo
+        el contrario. Esa costumbre de observar antes de decidir es, quizá, lo que más me ha
+        cambiado. Empecé con siete años menos de los que tengo ahora y nunca lo he dejado.
+      </p>
+      <h3>Recorrido deportivo</h3>
+      <ul class="list">
+        <li>Temporadas completas de competición autonómica, con resultados destacados.</li>
+        <li>Participación en campeonatos nacionales de mi categoría.</li>
+        <li>Convocatoria para representar a España en una competición internacional.</li>
+        <li>Condición de <strong>deportista de alto rendimiento</strong>.</li>
+      </ul>
+      <p>
+        Lo más útil que me ha dado la competición no son los resultados, sino el hábito de
+        analizar lo que he hecho mal. Un asalto perdido se ve en vídeo, se identifica un solo
+        error y se trabaja ese error concreto. Es, exactamente, la manera de arreglar un
+        programa: buscar la causa, no cambiarlo todo.
+      </p>
+    </article>
+
+    <!-- ============ ENTRADA 03 · VIAJAR ============ -->
+    <article class="post" id="viajar" aria-labelledby="viajar-title">
+      <header class="post__head">
+        <h2 id="viajar-title">Viajar para entender, no para ver</h2>
+        <p class="post__meta"><time datetime="2025">2025</time> · Viajes</p>
+      </header>
+      <p>
+        He viajado mucho por España, casi siempre por competiciones, y he tenido ocasión de
+        salir del país. Me interesan los sitios lejanos, y no tanto los monumentos como la forma
+        en que la gente de allí organiza su día.
+      </p>
+      <p>
+        Viajar enseña una cosa muy práctica: saber desenvolverse solo. Coger un transporte que no
+        entiendes, preguntar en un idioma que dominas a medias, llegar a la hora prevista. Son
+        pequeñas pruebas de autonomía que no se aprenden en casa.
+      </p>
+    </article>
+
+    <!-- ============ ENTRADA 04 · MÚSICA ============ -->
+    <article class="post" id="musica" aria-labelledby="musica-title">
+      <header class="post__head">
+        <h2 id="musica-title">La música como método</h2>
+        <p class="post__meta"><time datetime="2025">2025</time> · Costumbres</p>
+      </header>
+      <p>
+        Uso la música con una intención concreta. Antes de competir subo el volumen: funciona
+        como una señal para el cuerpo. En los tiempos muertos —el coche, el viaje de vuelta, la
+        casa— sirve para aprovechar esas horas sin distracciones.
+      </p>
+      <p>
+        No es un gusto decorativo, es una herramienta. Y como herramienta, también la ordeno: una
+        lista para entrenar, otra para viajar, otra para trabajar.
+      </p>
+    </article>
+
+    <!-- ============ ENTRADA 05 · INGLÉS ============ -->
+    <article class="post" id="ingles" aria-labelledby="ingles-title">
+      <header class="post__head">
+        <h2 id="ingles-title">Aprender inglés por independencia</h2>
+        <p class="post__meta"><time datetime="2025">2025</time> · Idiomas</p>
+      </header>
+      <p>
+        Estudio inglés por una razón práctica: quiero poder moverme fuera de España sin depender
+        de nadie. En la competición internacional se nota mucho la diferencia entre quien puede
+        hablar con los demás y quien necesita traductor.
+      </p>
+      <p>
+        La otra razón es el trabajo: casi toda la documentación técnica está en inglés. Avanzo
+        despacio, pero con constancia. Equivocarse hablando es la única forma de dejar de
+        equivocarse.
+      </p>
+    </article>
+
+    <!-- ============ ENTRADA 06 · ESTUDIOS (Bachillerato + C1 valenciano) ============ -->
+    <article class="post" id="estudios" aria-labelledby="estudios-title">
+      <header class="post__head">
+        <h2 id="estudios-title">Estudios y formación</h2>
+        <p class="post__meta"><time datetime="2025">2025</time> · Formación</p>
+      </header>
+      <p>
+        Mi formación combina una base académica con idiomas y un deporte de alto rendimiento.
+        Todo se apoya en el mismo método: constancia y revisión.
+      </p>
+      <ul class="list">
+        <li><strong>Bachillerato</strong> — finalizado.</li>
+        <li><strong>1º de DAM</strong> (Desarrollo de Aplicaciones Multiplataforma) — en curso, IES Simarro.</li>
+        <li><strong>C1 de valenciano</strong> — certificado.</li>
+        <li><strong>Inglés</strong> — en aprendizaje (objetivo B2).</li>
+      </ul>
+      <p>
+        La parte técnica la estoy construyendo ahora mismo, y por eso me interesa tanto la
+        programación: es la herramienta que me permite pasar de una idea a algo real.
+      </p>
+    </article>
+
+    <!-- ============ ENTRADA 07 · IA Y PROGRAMACIÓN ============ -->
+    <article class="post" id="ia" aria-labelledby="ia-title">
+      <header class="post__head">
+        <h2 id="ia-title">Quiero vivir de crear con IA</h2>
+        <p class="post__meta"><time datetime="2025">2025</time> · Futuro</p>
+      </header>
+      <p>
+        Estoy en primero de DAM porque quiero trabajar construyendo mis propios proyectos. La
+        programación me interesa por lo que permite: si sabes cómo está hecho, puedes levantar
+        prácticamente lo que se te ocurra en formato digital.
+      </p>
+      <p>
+        La inteligencia artificial ha cambiado la manera de empezar: una idea se puede prototipar
+        en un día y corregir después. Eso no sustituye el criterio, lo multiplica. Por eso
+        priorizo los fundamentos, no los atajos.
+      </p>
+      <blockquote>Medir, ejecutar, corregir un detalle y volver mañana. El mismo método en la pista y en el editor.</blockquote>
+    </article>
+
+    <!-- ============ ENTRADA 08 · PROYECTOS ============ -->
+    <article class="post" id="proyectos" aria-labelledby="proyectos-title">
+      <header class="post__head">
+        <h2 id="proyectos-title">Proyectos</h2>
+        <p class="post__meta"><time datetime="2025">2025</time> · Lo que estoy construyendo</p>
+      </header>
+      <p>
+        Aquí van algunos de los proyectos en los que trabajo. Son enlaces de ejemplo: sustitúyelos
+        por los tuyos reales cuando los tengas.
+      </p>
+      <ul class="list">
+        <li><a href="https://github.com/" target="_blank" rel="noopener">Marca personal (esta web)</a> — HTML, CSS y JS puros.</li>
+        <li><a href="https://github.com/" target="_blank" rel="noopener">Prototipo con IA</a> — idea → prueba en un día.</li>
+        <li><a href="https://github.com/" target="_blank" rel="noopener">Prácticas de DAM</a> — ejercicios y proyectos de clase.</li>
+      </ul>
+      <p>
+        <a class="btn" href="https://github.com/" target="_blank" rel="noopener">Ver todo en GitHub <span aria-hidden="true">→</span></a>
+      </p>
+    </article>
+  </main>
+
+  <!-- ============================ PIE (contacto) ============================ -->
+  <footer class="footer" id="contacto">
+    <h2>Hablemos</h2>
+    <p>
+      Si quieres proponerme un proyecto, una colaboración o simplemente escribirme sobre lo que
+      he contado aquí, puedes hacerlo por correo. Respondo en un plazo de veinticuatro horas.
+    </p>
+
+    <!-- ⚠️ Cambia el correo (enlace + data-copy) por el tuyo -->
+    <p class="contact-line">
+      <a id="mail" href="mailto:joan.catala.mateu@correo.es">joan.catala.mateu@correo.es</a>
+      <button type="button" id="copyMail" data-copy="joan.catala.mateu@correo.es">Copiar correo</button>
+    </p>
+
+    <div class="footer__cols">
+      <nav class="footer__col" aria-label="Secciones">
+        <h3>Secciones</h3>
+        <ul>
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#esgrima">Esgrima</a></li>
+          <li><a href="#estudios">Estudios</a></li>
+          <li><a href="#ia">IA y programación</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__col" aria-label="Temas">
+        <h3>También</h3>
+        <ul>
+          <li><a href="#viajar">Viajar</a></li>
+          <li><a href="#musica">Música</a></li>
+          <li><a href="#ingles">Inglés</a></li>
+          <li><a href="#inicio">Volver arriba</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__col" aria-label="Redes">
+        <h3>Redes</h3>
+        <ul>
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <p class="legal">© <span id="year">2025</span> Joan Català Mateu · Página hecha a mano con HTML, CSS y JavaScript.</p>
+  </footer>
+
+  <p class="toast" id="toast" role="status" aria-live="polite"></p>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
